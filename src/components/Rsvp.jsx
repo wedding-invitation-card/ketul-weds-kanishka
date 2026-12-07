@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
 import { Heart, Send, Sparkles } from "lucide-react";
-import { addRsvpLocal } from "@/utils/storage";
+import { submitBlessing } from "@/utils/storage";
 
 const TEAMS = [
   { id: "groom", label: "Team Groom" },
@@ -25,7 +25,7 @@ export default function Rsvp({ c = {} }) {
     }
     setSending(true);
     try {
-      addRsvpLocal({ ...form, events: [], team });
+      await submitBlessing({ ...form, events: [], team });
       toast.success("Your wishes are on their way! See you soon.");
       setForm({ name: "", phone: "", note: "" });
       setTeam("");

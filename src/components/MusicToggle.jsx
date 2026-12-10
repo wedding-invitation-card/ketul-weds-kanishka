@@ -82,7 +82,7 @@ export default function MusicToggle() {
             Wedding Invitation
           </p>
           <h2 className="text-3xl sm:text-4xl font-serif text-gold-soft mb-6">
-            Kanishka &amp; Ketul
+            Ketul &amp; Kanishka
           </h2>
           <button
             type="button"
